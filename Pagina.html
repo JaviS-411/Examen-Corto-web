@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Libro HTML & CSS</title>
+  <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+
+<h1 id="main-title">HTML & CSS: Curso práctico avanzado</h1>
+<button id="change-title-button">Cambiar título</button>
+
+<div class="contenedor">
+  <div class="columna izquierda">
+    <h3 id="book-data-title">Datos del libro</h3>
+    <p><b>Título:</b> HTML & CSS: Curso práctico avanzado</p>
+    <p><b>Autor:</b> Sergio Luján Mora</p>
+    <p><b>Editorial:</b> Publicaciones Altaria</p>
+    <p><b>Año de publicación:</b> 2015</p>
+    <p><b>ISBN:</b> 978-84-944049-4-8</p>
+    <button id="add-image-button">Agregar imagen</button>
+    <div id="image-container"></div>
+  </div>
+
+  <div class="columna derecha">
+    <h3 id="description-title">Descripción del libro</h3>
+    <p>
+      Aunque los inicios de Internet se remontan a los años sesenta, no ha sido hasta los años
+      noventa cuando, gracias a la Web, se ha extendido su uso por todo el mundo. En pocos años,
+      la Web ha evolucionado enormemente: se ha pasado de páginas sencillas, con pocas imágenes
+      y contenidos estáticos que eran visitadas por unos pocos usuarios a páginas complejas, con
+      contenidos dinámicos que provienen de bases de datos y que son visitadas por miles de
+      usuarios al mismo tiempo.
+    </p>
+    <p>
+      Todas las páginas están internamente construidas con la misma tecnología, con el Lenguaje
+      de marcas de hipertexto (HTML) y con las Hojas de estilo en cascada (CSS).
+    </p>
+    <p>
+      Este libro es adecuado para cualquiera que tenga interés en aprender a desarrollar sus
+      propias páginas web. No son necesarios conocimientos previos para aprender con este libro,
+      lo único que es necesario es saber utilizar un ordenador y saber navegar por la Web.
+    </p>
+
+    <h3>Contenido del libro</h3>
+    <button id="toggle-layout-button">Cambiar diseño</button>
+    <div class="seccion">
+      <p>
+        El contenido de este libro se estructura en tres apartados bien diferenciados:
+      </p>
+    </div>
+
+    <!-- Bloques paralelos -->
+    <div class="bloques-paralelos" id="content-layout">
+      <div class="bloque">
+        <p>
+          En la primera parte del libro se trabajan conceptos generales que son necesarios para poder
+          empezar a desarrollar páginas web: se explican qué es una página web y cómo funciona, se
+          describe la estructura básica de una página web y se estudian los conceptos de estándar web y
+          de accesibilidad web. También se presenta el lenguaje HTML y se muestran las etiquetas más
+          habituales, con especial interés en las tablas y formularios. Finalmente, se explica qué son
+          las hojas de estilo en cascada (CSS).
+        </p>
+      </div>
+      <div class="bloque">
+        <p>
+          En la segunda parte se trabaja directamente con el lenguaje HTML. Partiendo de la estructura
+          básica de una página web, se estudian las principales etiquetas de HTML que permiten dar
+          formato a un texto, insertar imágenes, crear listas, añadir enlaces, etc.
+        </p>
+        <p>
+          En la tercera parte se explica con detalle el lenguaje CSS que se emplea para definir la
+          presentación de las páginas web. Se estudian las distintas propiedades de CSS que permiten
+          definir el formato de los textos, márgenes, bordes, colores y fondos. También se estudian las
+          propiedades de CSS más avanzadas que permiten el diseño de páginas web.
+        </p>
+      </div>
+    </div>
+    <button id="change-description-style-button">Cambiar estilo</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

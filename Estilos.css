@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 60px;
+    line-height: 1.2;
+  }
+  
+  h1 {
+    text-align: center;
+  }
+  
+  /* Contenedor principal en 2 columnas */
+  .contenedor {
+    display: flex;
+    gap: 40px;   /* espacio entre columnas */
+    margin-top: 20px;
+  }
+  
+  .columna {
+    flex: 1;
+  }
+  
+  .izquierda {
+    max-width: 30%;   /* columna angosta */
+  }
+  
+  .derecha {
+    flex: 2;          /* columna ancha */
+    text-align: justify;
+    max-width: 60%;   /* Ajusta el ancho máximo */
+    width: 100%;      /* Asegura que ocupe todo el espacio disponible */
+  }
+  
+  h3 {
+    margin-top: 0;
+  }
+  
+
+  .seccion {
+    margin-bottom: 2em; /* Espacio entre las secciones */
+  }
+
+  .bloque {
+    margin-bottom: 3em; /* Espacio entre los bloques */
+  }
+
+  .bloques-paralelos {
+    display: flex; /* Coloca los bloques en paralelo */
+    flex-direction: row; /* Asegura que estén en línea horizontal */
+    gap: 30px; /* Espacio entre los bloques */
+    max-width: 50%; /* Reduce el ancho total del contenedor */
+  }
+
+  .bloques-paralelos .bloque {
+    flex: 1; /* Asegura que ambos bloques tengan el mismo ancho */
+    text-align: justify; /* Justifica el texto dentro de cada bloque */
+  }
